@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  #memory-dog-root,
+  .memory-dog-popup {
+    font-family: "Nunito", system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  .cozy-card {
+    @apply rounded-2xl bg-white/95 shadow-cozy backdrop-blur-sm border border-cozy-sand/60;
+  }
+
+  .cozy-btn {
+    @apply rounded-xl px-4 py-2 font-semibold transition-all duration-200 active:scale-95;
+  }
+
+  .cozy-btn-primary {
+    @apply cozy-btn bg-cozy-cocoa text-cozy-cream hover:bg-cozy-bark shadow-md;
+  }
+
+  .cozy-btn-ghost {
+    @apply cozy-btn bg-cozy-sand/50 text-cozy-bark hover:bg-cozy-sand;
+  }
+
+  .rating-easy {
+    @apply bg-cozy-mint text-cozy-bark;
+  }
+
+  .rating-medium {
+    @apply bg-cozy-sky text-cozy-bark;
+  }
+
+  .rating-hard {
+    @apply bg-cozy-blush text-cozy-bark;
+  }
+}
+
+/* Content script isolation */
+#memory-dog-overlay {
+  all: initial;
+  font-family: "Nunito", system-ui, sans-serif;
+}
+
+#memory-dog-overlay * {
+  box-sizing: border-box;
+}
